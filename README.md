@@ -63,7 +63,7 @@ A repo named `Ansh-2007-hub.github.io` would serve at the root domain instead. F
 
 | File | Lines | Role |
 |---|---:|---|
-| `index.html` | ~600 | All markup and copy |
+| `index.html` | 662 | All markup and copy |
 | `style.css` | — | Layout, theme, animation |
 | `main.js` | — | Loader, cursor, particles, scroll reveals, counters, scramble text |
 | `background.mp4` | ~1 MB | Looping video behind the 3D scene |
