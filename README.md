@@ -1,22 +1,41 @@
 <div align="center">
-
-# PixelForge
-
-**Solo studio for web platforms, AI tools and automation.**
-
-`Code that ships. Design that lands.`
-
-[Live site](https://ansh-2007-hub.github.io/PixelForge/) · [GitHub](https://github.com/Ansh-2007-hub) · [LinkedIn](https://www.linkedin.com/in/ansh-garg-tech) · PixelForge2207@gmail.com
-
+  <img src="docs/banner.svg" alt="PixelForge banner" width="100%" />
 </div>
+
+<h1 align="center">PixelForge</h1>
+
+<p align="center"><b>Code that ships. Design that lands.</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-5-E34F26?logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-3-1572B6?logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=20232A" alt="JavaScript ES6" />
+  <img src="https://img.shields.io/badge/three.js-r128-000000?logo=threedotjs&logoColor=white" alt="three.js" />
+</p>
+
+<p align="center">
+  <a href="https://ansh-2007-hub.github.io/PixelForge/"><b>Live site</b></a> ·
+  <a href="https://github.com/Ansh-2007-hub">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/ansh-garg-tech">LinkedIn</a> ·
+  <a href="mailto:PixelForge2207@gmail.com">Email</a>
+</p>
 
 ---
 
-## What this is
+A one-page portfolio for PixelForge, a one-person studio for web platforms, AI tools and automation. It shows six services, a five-step process, five real projects and the contact routes.
 
-A one-page portfolio for PixelForge, a one-person studio. It shows six services, a five-step process, five real projects, and the contact routes. No framework, no build step, no package manager — one HTML file, one stylesheet, one script.
+No framework. No build step. No package manager. One HTML file, one stylesheet, one script.
 
-The page is built to feel like a studio site, not a template: a loading screen that writes itself as code, a custom cursor, a 3D particle background, scroll reveals, a scramble-text intro, an orbit diagram, a marquee of tools, and a stack of work cards.
+The page is built to feel like a studio, not a template: a loading screen that writes itself as code, a custom cursor, a 3D particle background, scroll reveals, a scramble-text intro, an orbit diagram, a tool marquee and a stack of work cards.
+
+## At a glance
+
+| | |
+|---|---|
+| **Type** | Static studio site |
+| **Files** | `index.html`, `style.css`, `main.js` |
+| **Motion** | three.js r128 from CDN, IntersectionObserver reveals |
+| **Privacy** | No tracking, no analytics, no cookies |
 
 ## Sections
 
@@ -30,48 +49,39 @@ The page is built to feel like a studio site, not a template: a loading screen t
 | About | Scramble text about Ansh |
 | Contact | Email, GitHub, LinkedIn, phone |
 
-## Stack
-
-- Plain HTML, CSS and JavaScript (ES6)
-- [three.js r128](https://threejs.org/) from a CDN for the particle background
-- Google Fonts: Inter and Playfair Display
-- No tracking, no analytics, no cookies
-
 ## Run locally
 
-Open `index.html` in a browser. That is enough — all paths are relative.
+Open `index.html` in a browser. All paths are relative, so that is enough.
 
-If you want a local server (better for the video background on some browsers):
+For a local server (better for the video background in some browsers):
 
 ```bash
 python -m http.server 8000
-# then open http://localhost:8000
+# open http://localhost:8000
 ```
 
 ## Deploy to GitHub Pages
 
-This is a fully static site, so Pages serves it straight from the repo.
-
 1. Repo → **Settings → Pages**
 2. **Source**: `Deploy from a branch`
 3. **Branch**: `main` / `(root)` → **Save**
-4. Wait about a minute, then open `https://Ansh-2007-hub.github.io/PixelForge/`
+4. Open `https://ansh-2007-hub.github.io/PixelForge/`
 
-A repo named `Ansh-2007-hub.github.io` would serve at the root domain instead. For a custom domain, add a `CNAME` file with your domain and point DNS at GitHub.
+A repo named `Ansh-2007-hub.github.io` would serve at the root domain. For a custom domain, add a `CNAME` file and point DNS at GitHub.
 
 ## Files
 
-| File | Lines | Role |
-|---|---:|---|
-| `index.html` | 662 | All markup and copy |
-| `style.css` | — | Layout, theme, animation |
-| `main.js` | — | Loader, cursor, particles, scroll reveals, counters, scramble text |
-| `background.mp4` | ~1 MB | Looping video behind the 3D scene |
+| File | Role |
+|---|---|
+| `index.html` | All markup and copy |
+| `style.css` | Layout, theme, animation |
+| `main.js` | Loader, cursor, particles, reveals, counters, scramble text |
+| `background.mp4` | Looping video behind the 3D scene |
 
-## Accessibility notes
+## Accessibility
 
 - A skip link jumps to the main content.
-- The scramble paragraph has an `sr-only` twin with the real text, so screen readers get the sentence without the animation.
+- The scramble paragraph has an `sr-only` twin, so screen readers get the real sentence.
 - Reduced-motion users get static states for the reveal animations.
 - All icons are inline SVG and every link has a visible label.
 
